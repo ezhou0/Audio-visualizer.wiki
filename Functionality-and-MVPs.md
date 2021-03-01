@@ -10,5 +10,5 @@ With this visualizer, users will be able to
 * adjust volume
 In addition, this project will include:
 
-An 'about' modal describing user functions
-A Production README
+* An 'about' modal describing user functions
+* A Production README
