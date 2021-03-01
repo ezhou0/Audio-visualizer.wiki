@@ -8,6 +8,7 @@ With this visualizer, users will be able to
 * customize templates and color
 * play/pause audio
 * adjust volume
+
 In addition, this project will include:
 
 * An 'about' modal describing user functions
