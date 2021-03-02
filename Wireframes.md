@@ -1,1 +1,1 @@
-![Wireframe](/desktop/Wireframe)
+![](https://user-images.githubusercontent.com/36352637/109614036-e0f2b000-7ae6-11eb-8662-4595434457f2.png)
