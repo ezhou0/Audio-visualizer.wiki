@@ -6,6 +6,6 @@ This audio visualizer allows the user to import their own audio files or use pre
 
 
 * [Functionality & MVP](https://github.com/ezhou0/JS-Project/wiki/Functionality-and-MVPs/)
-* [Wireframes](https://github.com/ezhou0/JS-Project/wiki/Wireframe/)
+* [Wireframes](https://github.com/ezhou0/JS-Project/wiki/Wireframes/)
 * [Architecture and Technologies](https://github.com/ezhou0/JS-Project/wiki/Design/)
 * [Implementation Timeline](https://github.com/ezhou0/JS-Project/wiki/Timeline/)
